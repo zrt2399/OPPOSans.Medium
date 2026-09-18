@@ -5,15 +5,16 @@
 		<TargetFramework>net10.0-windows</TargetFramework>
 		<Nullable>enable</Nullable>
 		<DebugType>embedded</DebugType>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
 		<UseWPF>true</UseWPF>
 	</PropertyGroup>
 
 	<ItemGroup>
-	  <PackageReference Include="WPF-UI" Version="4.3.0" />
+		<PackageReference Include="WPF-UI" Version="4.2.1" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\..\OPPOSans.Medium.Wpf\OPPOSans.Medium.Wpf.csproj" />
+		<ProjectReference Include="..\..\OPPOSans.Medium.Wpf\OPPOSans.Medium.Wpf.csproj" />
 	</ItemGroup>
 
 </Project>

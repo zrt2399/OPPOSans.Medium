@@ -38,7 +38,7 @@
         </ResourceDictionary>
     </Window.Resources>
 
-    <Border Margin="24" Background="{DynamicResource DemoOuterCardBackgroundBrush}">
+    <Border Padding="24" Background="{DynamicResource DemoOuterCardBackgroundBrush}">
         <Grid RowDefinitions="Auto,20,Auto,20,*">
             <StackPanel Spacing="6">
                 <TextBlock FontSize="24"
